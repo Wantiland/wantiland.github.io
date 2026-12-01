@@ -3,6 +3,10 @@ layout: about
 title: About
 permalink: /
 subtitle: Weiyang College · Tsinghua University · Beijing, China
+profile:
+  align: right
+  image: portrait/small.jpg
+  image_circular: false
 selected_papers: true
 ---
 

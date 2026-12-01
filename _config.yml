@@ -255,7 +255,13 @@ exclude:
   - assets/plotly
   - assets/rendercv
   - assets/video
-  - assets/img
+  - assets/img/[0-9]*.jpg
+  - assets/img/book_covers
+  - assets/img/prof_pic*
+  - assets/img/publication_preview
+  - assets/img/rhino.png
+  - assets/img/star-history*
+  - assets/img/template_error.png
   - assets/json
   - assets/pdf/example_pdf.pdf
   - purgecss.config.js
@@ -463,7 +469,7 @@ imagemagick:
     - 800
     - 1400
   input_directories:
-    - assets/img/
+    - assets/img/portrait/
   input_formats:
     - ".jpg"
     - ".jpeg"

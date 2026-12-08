@@ -7,8 +7,8 @@ first_name: Hongtao
 middle_name:
 last_name: Zhong
 description: >
-  Hongtao Zhong studies robot reinforcement learning, self-evolving language agents,
-  and generative models at Tsinghua University.
+  Hongtao Zhong studies self-evolving language agents, 3D human–object reconstruction,
+  and robot reinforcement learning.
 footer_text: >
   Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
 keywords: Hongtao Zhong, Tsinghua University, reinforcement learning, self-evolving agents, generative modeling, multimodal learning

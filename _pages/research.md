@@ -6,34 +6,32 @@ nav: true
 nav_order: 1
 ---
 
-## Robot reinforcement learning with flow policies
-
-**IIIS, Tsinghua University** · October 2026–present
-
-Research intern advised by Prof. Mengdi Xu
-
-During Flow Policy Optimization, a robot policy can stop sampling distinct actions. I track policy entropy to identify when this happens and investigate whether explicitly regularizing entropy can preserve multiple action modes.
-
-## Reconstructing human–object interactions
-
-**GRASP Laboratory, University of Pennsylvania** · July–October 2026
-
-Research intern advised by Prof. Lingjie Liu
-
-I designed a feed-forward pipeline that reconstructs a person and their surroundings from monocular video, then uses both reconstructions to estimate an object’s six-degree-of-freedom pose. I aligned the SMPL body model with the scene point cloud and redesigned the decoder to predict object scale and translation.
-
 ## Self-evolving language agents
 
 **LEAP Lab, Department of Automation, Tsinghua University** · March 2026–present
 
 Research intern advised by Prof. Gao Huang
 
-I used SelfOPD to distill strategies from a language agent’s past attempts into its model weights. Performance rose during the first rounds of distillation and then declined. I’m investigating what drives that reversal.
+- How can a language agent retain and reuse strategies when its past attempts no longer fit in the context window?
+- I used SelfOPD to distill those strategies into the agent’s weights. Performance rose in early rounds and then declined. I am designing tests on unseen tasks to determine whether repeated distillation weakens generalization.
+- I lead the project, from designing and implementing the experiments to evaluating how performance changes from one round to the next.
 
-## Modeling time-dependent physical fields
+## 3D reconstruction of human–object interactions
 
-**THUML, Tsinghua University** · November 2025–January 2026
+**GRASP Laboratory, University of Pennsylvania** · July–October 2026
 
-Research intern advised by Prof. Mingsheng Long
+Research intern advised by Prof. Lingjie Liu
 
-I extended a single-frame model for partial differential equations to predict how physical fields evolve over time. I compared teacher forcing, diffusion forcing, and full diffusion for sequence prediction.
+- We built WHOLE to reconstruct 3D human motion, scenes, and object poses from monocular video in a single forward pass.
+- On BEHAVE, WHOLE reduced median SMPL root position error from 22.3 cm (UniSH) to 9.5 cm and median object scale error from 16.7% (SAM 3D Objects) to 3.5%.
+- I led the project, aligned SMPL bodies with scene point clouds, and redesigned the decoder to predict object scale and translation.
+
+## Robot reinforcement learning with flow policies
+
+**IIIS, Tsinghua University** · November 2026–present
+
+Research intern advised by Prof. Mengdi Xu
+
+- I study how to preserve distinct action modes during Flow Policy Optimization (FPO) for robot control.
+- I track policy entropy during training to pinpoint when modes collapse and investigate whether explicit entropy regularization can prevent that collapse.
+- I initiated the project and lead the experiments. Comparing FPO with other flow-based reinforcement learning methods motivated my focus on entropy.

@@ -10,10 +10,10 @@ profile:
 selected_papers: true
 ---
 
-I’m Hongtao Zhong, an undergraduate at Tsinghua University pursuing a dual major in Mathematics and Physics and Software Engineering. I study how autonomous agents learn to act in physical and digital environments. My interests span reinforcement learning, self-evolving agents, generative modeling, and multimodal learning.
+I’m Hongtao Zhong, an undergraduate at Tsinghua University’s Weiyang College pursuing a dual major in Mathematics and Physics and Software Engineering. I study how agents learn policies that generalize and how models of world dynamics can help them reason and act in physical and digital environments.
 
-Two questions guide my current work. At IIIS, I study when a robot’s flow policy stops exploring distinct actions and whether entropy regularization can preserve that diversity. At LEAP Lab, I investigate why language agents initially improve when they learn from their own attempts, then lose some of those gains over successive rounds of distillation.
+At LEAP Lab, I lead a project on how language agents can reuse strategies from past attempts once those experiences outgrow the context window. At Penn’s GRASP Laboratory, I led the development of WHOLE, a system that reconstructs human motion, scenes, and object poses from monocular video. At IIIS, I study how robot policies can preserve distinct action modes during reinforcement learning.
 
-My earlier work includes reconstructing human–object interactions from monocular video at Penn’s GRASP Laboratory and modeling how physical fields evolve over time at THUML. Read more about my [research experience]({{ '/research/' | relative_url }}).
+Read more about my [research experience]({{ '/research/' | relative_url }}) and [publications]({{ '/publications/' | relative_url }}).
 
 [Email](mailto:zhonght23@mails.tsinghua.edu.cn) · [GitHub](https://github.com/Wantiland) · [Curriculum vitae (PDF)]({{ '/assets/pdf/Hongtao-Zhong-CV.pdf' | relative_url }})

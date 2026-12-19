@@ -1,4 +1,4 @@
-# RL Learning Notes — How Language Models Learn from Their Own Answers
+# RL Learning Note
 
 Oct 18, 2026
 
